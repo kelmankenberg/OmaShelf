@@ -6,7 +6,7 @@ import qs.Ui
 
 BarWidget {
   id: root
-  moduleName: "kel.omashelf"
+  moduleName: "kelmankenberg.omashelf"
   implicitWidth: button.implicitWidth
   implicitHeight: button.implicitHeight
 

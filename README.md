@@ -11,9 +11,9 @@ tags, artists, and tracks. No personal catalog data is included.*
 
 | | |
 | --- | --- |
-| Plugin ID | `kel.omashelf` |
+| Plugin ID | `kelmankenberg.omashelf` |
 | Version | `0.1.0` |
-| Author | Kelly |
+| Author | kelmankenberg |
 | License | [MIT](LICENSE) |
 | Suggested marketplace category | Productivity |
 | Suggested marketplace tags | `bar`, `media`, `quickshell` |
@@ -77,18 +77,19 @@ Follow the placement prompt, then click the disc icon in the bar. If installed
 without enabling it:
 
 ```sh
-omarchy plugin enable kel.omashelf
+omarchy plugin enable kelmankenberg.omashelf
 ```
 
 OmaShelf defaults to the right-hand bar section. You can move it with:
 
 ```sh
-omarchy bar move kel.omashelf --section right
+omarchy bar move kelmankenberg.omashelf --section right
 ```
 
-If a previous locally built copy already occupies the same plugin ID, export
-your library first, remove that plugin through Omarchy, and install the
-repository version. Do not overwrite or delete your catalog to reinstall.
+The former plugin ID was `kel.omashelf`. When migrating from that version,
+export your library first, disable and remove the old plugin through Omarchy,
+then install the new version and choose its bar placement. The catalog is
+stored separately and remains on disk; do not overwrite or delete it.
 
 ## Use
 
@@ -181,14 +182,14 @@ no catalog, diagnostics, or attachments are sent automatically.
 For a Git-managed installation:
 
 ```sh
-omarchy plugin update kel.omashelf
+omarchy plugin update kelmankenberg.omashelf
 ```
 
 To disable the widget or remove the plugin:
 
 ```sh
-omarchy plugin disable kel.omashelf
-omarchy plugin remove kel.omashelf
+omarchy plugin disable kelmankenberg.omashelf
+omarchy plugin remove kelmankenberg.omashelf
 ```
 
 The default catalog directory is separate from the plugin and remains on disk.

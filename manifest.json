@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "id": "kel.omashelf",
+  "id": "kelmankenberg.omashelf",
   "name": "OmaShelf",
   "version": "0.1.0",
-  "author": "Kelly",
+  "author": "kelmankenberg",
   "description": "Catalog data discs and audio CDs with offline search, tags, MusicBrainz identification, and JSON/XML backups.",
   "kinds": ["bar-widget"],
   "entryPoints": {

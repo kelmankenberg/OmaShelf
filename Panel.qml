@@ -8,8 +8,8 @@ import "Selection.js" as Selection
 
 Panel {
   id: root
-  moduleName: "kel.omashelf"
-  ipcTarget: "kel.omashelf"
+  moduleName: "kelmankenberg.omashelf"
+  ipcTarget: "kelmankenberg.omashelf"
   manageIpc: false
 
   property var anchorItem: null
